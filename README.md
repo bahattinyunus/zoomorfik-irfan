@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# Zoomorfik İrfan: Kadim Spiritüel Yapılarda Hayvanların Ontolojik Yeri ve Sembolizmi
 
 > *"Yeryüzünde yürüyen hiçbir hayvan ve iki kanadıyla uçan hiçbir kuş yoktur ki, (onlar da) sizin gibi birer ümmet olmasınlar. Biz Kitap'ta hiçbir şeyi eksik bırakmadık."*  
